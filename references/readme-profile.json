@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 180｜Vintage Circular Travel Stamp: condenses a photo's main subject plus one or two telling details of its setting into a small round vintage souvenir stamp on warm aged ivory paper — hand-carved rubber-stamp and etching texture with uneven, worn, broken lines, old paper fibre, pressed relief, ink bleed, slight misregistration and patchy prints, in 2–3 slightly faded stamp-ink colours from the photo (brick red, ochre, turmeric, olive, deep brown) and a few tiny gold-foil touches. Large whitespace, with an English headline and a smaller keyword line below the stamp. The brief forbids left-right layouts and Chinese captions. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-180 or asks for a vintage travel stamp, rubber-stamp souvenir or postmark-style travel journal from a photo.",
+  "skill_description": "XXD Panel 180｜Faded Double Ring · Woodcut Overprint · Travel Keepsake Stamp: condenses a photo's main subject plus one or two telling details of its setting into a small round vintage souvenir stamp on warm aged ivory paper — hand-carved rubber-stamp and etching texture with uneven, worn, broken lines, old paper fibre, pressed relief, ink bleed, slight misregistration and patchy prints, in 2–3 slightly faded stamp-ink colours from the photo (brick red, ochre, turmeric, olive, deep brown) and a few tiny gold-foil touches. Large whitespace, with an English headline and a smaller keyword line below the stamp. The brief forbids left-right layouts and Chinese captions. Outputs PNG top-bottom comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-180 or asks for a vintage travel stamp, rubber-stamp souvenir or postmark-style travel journal from a photo. Formerly Vintage Circular Travel Stamp.",
   "short_description": "双圈褪色圆·木刻套色盖印·旅行纪念戳：把照片主体和一两个环境线索刻成一枚旧纸上的复古圆形纪念章",
   "zh-CN": {
     "name": "双圈褪色圆·木刻套色盖印·旅行纪念戳",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Vintage Circular Travel Stamp",
+    "name": "Faded Double Ring · Woodcut Overprint · Travel Keepsake Stamp",
+    "old_name": "Vintage Circular Travel Stamp",
+    "open": "It looks like a large wooden stamp pressed onto old paper, with the ink still a little patchy and tiny touches of gold at the edges. The image sits inside a double-line circle, with a row of big English lettering underneath.",
+    "points": [
+      {
+        "title": "Big lettering fills in for the wine",
+        "text": "In the original photo of the cherries and figs, there's a glass of red wine at the corner of the table. The fruit bowl is carved inside the circular stamp, but the glass is left out. Underneath, it says “FRUIT & WINE”. The words stand in for the glass, so the whole circle belongs to the fruit bowl.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "Brick-red ink brings out the glass bottle",
+        "text": "Render the transparent glass in brick-red ink and you can still tell it's the same bottle. In the image of the perfume bottle by the window, fine lines pick out the bottle's vertical ribs, like the segments of a pumpkin, and round stopper. The highlights leave the old paper showing through, keeping the ridges and reflections.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "To get that weathered old-stamp look, put “colour misregistration” and “localised ink dropout” in the prompt. Let the colour areas sit slightly out of alignment, so the paper shows through where the ink is missing, then add one small gilded number. It works on a coffee cup sleeve too: carve the beans with two-colour printing and localised ink dropout, then press a gilded date into a corner.",
+    "trick_prompt": "Old paper background, main subject carved as a double-line circular woodcut stamp, printed with two or three faded inks, with colour misregistration and localised ink dropout, a few small gilded details at the edges.",
+    "when": "Photos that still feel balanced inside a circle: a small bird on a branch, a perfume bottle, a person's profile, a bowl of fruit.",
     "tagline": "Carves the star of your photo and one or two setting clues into a round vintage souvenir stamp on aged ivory paper.",
     "look": "On warm, aged ivory paper sits a small round souvenir stamp: the photo's main subject plus one or two of its most telling surroundings, summed up in the broken lines of a hand-carved rubber stamp and an etching, uneven in weight with worn edges. Old paper fibre, pressed relief, ink bleed, slight misregistration and patchy prints are all visible, and fine ornamental lines, numbers or badge details can carry a touch of gold foil. Two or three colours from the photo become slightly faded stamp inks such as brick red, ochre, turmeric, olive green or deep brown. Wide white space surrounds the stamp, with an English headline and a smaller line of keywords beneath it. The original brief rules out left-right layouts and Chinese captions.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "旅の記憶を刻むレトロ円形スタンプ",
-    "tagline": "写真の主役と周囲の手がかり一、二点を、古びた象牙色の紙に押したレトロな丸い記念スタンプに刻みます。",
+    "name": "褪せた二重円・木版スタンプの重ね押し・旅の記念スタンプ",
+    "old_name": "旅の記憶を刻むレトロ円形スタンプ",
+    "open": "古い紙に大きな木版スタンプを押したようです。インクはまだらに残り、縁の隅には細かな金色の飾りがちらり。絵は二重線の円枠に収まり、その下に英字の大きな文字が並びます。",
+    "points": [
+      {
+        "title": "大きな文字がグラスの代わり",
+        "text": "さくらんぼといちじくの絵では、元の写真のテーブルの隅に赤ワインのグラスが1つあります。円形の印影には果物の鉢が彫られ、ワイングラスは彫られていません。それでも下に「FRUIT & WINE」と書かれ、文字がグラスの代わりをして、円枠の中は果物の鉢を中心にまとまっています。",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "赤茶のインクでガラス瓶",
+        "text": "透明なガラスを赤茶色のインクに置き換えても、同じ瓶だと見分けられます。窓辺の香水瓶の絵では、かぼちゃを思わせる縦の筋も、丸い栓も細い線で彫られています。明るいところは古紙の色をそのまま残し、瓶の稜線と光の反射が描かれています。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "古いスタンプのかすれを出すなら、プロンプトに「版ズレ」と「部分的な印刷抜け」を入れます。色面を少しずつずらし、インクの抜けたところから紙の色を見せて、隅に金箔の番号をひとつ添えます。コーヒーカップのスリーブにも使えます。豆を彫って2色で部分的に印刷を抜き、隅に金箔の日付を押します。",
+    "trick_prompt": "古紙の背景、主役を二重線の円形木版スタンプとして彫る、2〜3色の褪せた印肉で重ね刷り、版ズレと部分的なかすれ、隅に小さな金箔の飾りを少し",
+    "when": "円枠に収めても散らかって見えない写真：枝にとまる小鳥、香水瓶、人物の横顔、果物の鉢。",
+    "tagline": "写真の主役と周りの手がかりを1つか2つ、古びた象牙色の紙に押した丸いレトロな記念スタンプに彫ります。",
     "look": "温かく古びた象牙色の紙に、小さな丸い記念スタンプが押されています。写真の主役に、いちばん特徴的な周囲の要素を一、二点加え、手彫りの消しゴムはんこやエッチングの途切れる線でまとめます。線の太さは不揃いで、すり減った縁があります。古い紙の繊維、押した凹凸、インクのにじみ、わずかな版ずれ、かすれがすべて見え、細い飾り線、番号、紋章の細部に少しだけ金箔を使うこともあります。色は写真から二、三色を取り、少し褪せたレンガ色、黄土、ウコン色、オリーブ、焦げ茶のような古いスタンプインクの色にします。スタンプのまわりは広い余白で、その下に英語の大きな見出しと小さなキーワードが一行ずつ入ります。原始プロンプトでは左右分割と中国語の字幕は使いません。",
     "traits": [
       "レトロな丸い記念スタンプ",
-      "消しゴムはんこと木版の質感",
-      "褪せたスタンプインク",
-      "わずかな金箔",
-      "英語の見出しとキーワード"
+      "木版スタンプの質感",
+      "褪せた印肉の色",
+      "少量の金箔",
+      "英字のタイトルとキーワード"
     ],
     "good": [
       "旅を象徴するランドマークや場面：灯台、雪山、古い橋、駅舎、海辺の小屋",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "빈티지 원형 여행 기념 스탬프",
-    "tagline": "사진 속 주인공과 주변 단서 한두 가지를 낡은 상아색 종이 위 둥근 빈티지 기념 스탬프로 새깁니다.",
+    "name": "바랜 이중 원 · 목판 다색 인쇄 · 여행 기념 도장",
+    "old_name": "빈티지 원형 여행 기념 스탬프",
+    "open": "낡은 종이에 커다란 목판 도장을 찍은 듯해요. 잉크가 고르게 배지 않은 가장자리에는 작은 금빛 장식이 흩어져 있어요. 그림은 이중 선 원 안에 들어가고, 아래에는 큼직한 영문 한 줄이 놓여요.",
+    "points": [
+      {
+        "title": "큰 글자가 와인 잔 자리를 메워요",
+        "text": "체리와 무화과 그림에는 원래 탁자 모서리에 와인 잔이 하나 있어요. 원형 도장 안에는 과일 그릇만 새겨졌지만, 아래에 'FRUIT & WINE'이라고 찍혀 있어요. 글자가 와인 잔 자리를 메우면서 원 안의 시선이 과일 그릇에 모여요.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "벽돌색 인주로 유리병을 새겨요",
+        "text": "투명한 유리 표현을 벽돌색 인주로 바꿔도 같은 병으로 알아볼 수 있어요. 창가의 향수병 그림에서는 병 몸통의 세로 능선과 둥근 마개 꼭지를 가는 선으로 새겼어요. 밝은 부분은 낡은 종이 바탕을 그대로 드러내서 병의 면과 반사가 살아나요.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "옛 도장의 얼룩진 느낌을 내려면 프롬프트에 '색판 어긋남'과 '부분적인 잉크 누락'을 넣으면 돼요. 색판을 조금씩 어긋나게 찍고, 잉크가 빠진 곳에는 종이 바탕이 보이게 한 뒤 모서리에 금박 번호를 하나 찍어요. 커피 컵 슬리브에도 잘 어울려요. 원두를 두 가지 색으로 부분적으로 잉크가 빠진 듯 새기고, 모서리에 금박 날짜를 찍어 보세요.",
+    "trick_prompt": "낡은 종이 바탕, 주제를 이중 선의 원형 목판화 도장으로 새김, 바랜 인주 두세 가지로 다색 인쇄, 색판 어긋남과 부분적인 잉크 누락, 모서리에 금박 장식 표식 소량",
+    "when": "원 안에 넣어도 산만해 보이지 않는 사진: 나뭇가지 위 작은 새, 향수병 하나, 사람의 옆얼굴, 과일 한 그릇.",
+    "tagline": "사진의 주인공과 주변 단서 한두 가지를 낡은 아이보리색 종이 위에 둥근 빈티지 기념 도장으로 새겨요.",
     "look": "따뜻하게 바랜 상아색 종이 위에 작고 둥근 기념 스탬프가 찍혀 있습니다. 사진의 핵심 주인공에 가장 특징적인 주변 요소 한두 가지를 더해, 손으로 판 고무 스탬프와 에칭 판화의 끊긴 선으로 요약하며, 선은 굵기가 고르지 않고 닳은 가장자리가 있습니다. 오래된 종이 섬유, 눌린 요철, 잉크 번짐, 약간의 판 어긋남, 군데군데 덜 찍힌 자국이 다 보이고, 가는 장식선, 번호, 휘장 세부에 금박을 조금 쓸 수 있습니다. 색은 사진에서 두세 가지를 골라 살짝 바랜 벽돌색, 황토, 강황색, 올리브, 짙은 갈색 같은 옛 스탬프 잉크 색으로 바꿉니다. 스탬프 주변은 넓은 여백이고, 그 아래에 영어 큰 제목 한 줄과 작은 키워드 한 줄이 들어갑니다. 원본 프롬프트는 좌우 분할과 중국어 자막을 쓰지 않습니다.",
     "traits": [
-      "빈티지 원형 기념 스탬프",
-      "고무 스탬프 목판 질감",
-      "바랜 스탬프 잉크",
-      "약간의 금박",
-      "영어 제목과 키워드"
+      "복고풍 원형 기념 도장",
+      "목판 고무도장 질감",
+      "바랜 인주 색",
+      "소량의 금박",
+      "영문 제목과 키워드"
     ],
     "good": [
       "여행을 대표하는 랜드마크와 장면: 등대, 설산, 옛 다리, 기차역, 바닷가 오두막",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "ختم سفر دائري بطابع عتيق",
-    "tagline": "يحفر بطل صورتك وتلميحاً أو تلميحين من مكانه في ختم تذكاري دائري عتيق على ورق عاجي قديم.",
+    "name": "دائرة مزدوجة باهتة · ختم خشبي بألوان متراكبة · ختم تذكاري للسفر",
+    "old_name": "ختم سفر دائري بطابع عتيق",
+    "open": "كأن ختماً خشبياً كبيراً طُبع على ورق قديم؛ الحبر لم يتوزع بالتساوي، وعلى الأطراف لمسات ذهبية دقيقة. ينكمش المشهد داخل إطار دائري مزدوج، وتحته سطر من كلمات إنجليزية كبيرة.",
+    "points": [
+      {
+        "title": "الكلمات الكبيرة عوّضت كأس النبيذ",
+        "text": "في الصورة الأصلية للكرز والتين كأس نبيذ أحمر عند طرف الطاولة. نُقش وعاء الفاكهة داخل الختم الدائري، ولم تُنقش الكأس، لكن تحته طُبعت عبارة «FRUIT & WINE» (الفاكهة والنبيذ). عوّضت الكلمات غياب الكأس، فصار الإطار الدائري كله من نصيب وعاء الفاكهة.",
+        "sample": "sample-10.png"
+      },
+      {
+        "title": "حبر قرميدي نقش الزجاجة",
+        "text": "حتى حين استُبدل الزجاج الشفاف بحبر أحمر قرميدي، ظل بالإمكان التعرّف إلى أنها الزجاجة نفسها. في صورة زجاجة العطر قرب النافذة، نُقشت أضلاع جسم الزجاجة المقسّم كاليقطينة، وكذلك السدادة الكروية، بخطوط دقيقة. وتركت المساحات المضيئة ورق الخلفية القديم ظاهراً، فحُفظت الأوجه والانعكاسات.",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "لإظهار أثر الختم القديم المتآكل، أضف إلى الموجّه «اختلال محاذاة ألوان الطباعة» و«نقص موضعي في الطباعة». اجعل مساحات اللون غير متطابقة قليلاً، ودع الورق يظهر حيث يقل الحبر، ثم أضف رقماً مذهّباً واحداً. وتنفع الفكرة أيضاً لغلاف كوب قهوة: انقش حبوب القهوة بطباعة ناقصة بلونين، وضع تاريخاً مذهّباً في الزاوية.",
+    "trick_prompt": "خلفية من ورق قديم، العنصر الرئيسي منقوش كختم خشبي دائري مزدوج الخطوط، مطبوع بطبقات متراكبة من حبر ختم باهت بلونين أو ثلاثة، مع اختلال محاذاة ألوان الطباعة ونقص موضعي في الطباعة، ولمسات صغيرة مذهّبة عند الأطراف.",
+    "when": "صور لا تبدو مبعثرة حين تُحصر داخل إطار دائري: طائر صغير على غصن، زجاجة عطر، وجه جانبي لشخص، أو وعاء فاكهة.",
+    "tagline": "يحوّل العنصر الرئيسي في الصورة وإشارة أو إشارتين من محيطه إلى ختم تذكاري دائري عتيق، مطبوع على ورق عاجي معتّق.",
     "look": "على ورق عاجي دافئ قديم يستقر ختم تذكاري دائري صغير: العنصر الرئيسي في الصورة مع عنصر أو عنصرين من أبرز ما يحيط به، مختزلة بخطوط متقطعة كخطوط ختم مطاطي محفور يدوياً وطباعة محفورة، متفاوتة السماكة بحواف مهترئة. تظهر ألياف الورق القديم وبروز الضغط وتسرّب الحبر وانزياح طباعي خفيف وطبعات ناقصة، ويمكن أن تحمل الخطوط الزخرفية الدقيقة أو الأرقام أو تفاصيل الشارة لمسة من رقائق الذهب. تتحول لونان أو ثلاثة ألوان من الصورة إلى أحبار أختام باهتة قليلاً مثل الأحمر الطوبي والمغرة والكركمي والزيتوني والبني الداكن. يحيط بالختم فراغ أبيض واسع، وتحته عنوان كبير بالإنجليزية وسطر أصغر من الكلمات المفتاحية. ويستبعد الوصف الأصلي التخطيط الجانبي والتعليقات الصينية.",
     "traits": [
-      "ختم تذكاري دائري",
-      "ملمس الختم المطاطي المحفور",
-      "أحبار أختام باهتة",
-      "لمسة رقائق ذهب",
-      "عنوان وكلمات بالإنجليزية"
+      "ختم تذكاري دائري عتيق",
+      "ملمس ختم مطاطي محفور بأسلوب الحفر الخشبي",
+      "ألوان حبر باهتة",
+      "لمسات قليلة من رقائق الذهب",
+      "عنوان وكلمات مفتاحية بالإنجليزية"
     ],
     "good": [
       "معالم ومشاهد تلخّص رحلة: منارة، قمة مثلجة، جسر قديم، محطة قطار، كوخ على الشاطئ",

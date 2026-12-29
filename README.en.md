@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 180｜Vintage Circular Travel Stamp
+# XXD Panel 180｜Faded Double Ring · Woodcut Overprint · Travel Keepsake Stamp
 
 **Carves the star of your photo and one or two setting clues into a round vintage souvenir stamp on aged ivory paper.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+It looks like a large wooden stamp pressed onto old paper, with the ink still a little patchy and tiny touches of gold at the edges. The image sits inside a double-line circle, with a row of big English lettering underneath.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-10.png" alt="Big lettering fills in for the wine"><br><strong>Big lettering fills in for the wine</strong><br>In the original photo of the cherries and figs, there's a glass of red wine at the corner of the table. The fruit bowl is carved inside the circular stamp, but the glass is left out. Underneath, it says “FRUIT &amp; WINE”. The words stand in for the glass, so the whole circle belongs to the fruit bowl.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-06.png" alt="Brick-red ink brings out the glass bottle"><br><strong>Brick-red ink brings out the glass bottle</strong><br>Render the transparent glass in brick-red ink and you can still tell it's the same bottle. In the image of the perfume bottle by the window, fine lines pick out the bottle's vertical ribs, like the segments of a pumpkin, and round stopper. The highlights leave the old paper showing through, keeping the ridges and reflections.</td>
+  </tr>
+</table>
+
+**Steal this trick:** To get that weathered old-stamp look, put “colour misregistration” and “localised ink dropout” in the prompt. Let the colour areas sit slightly out of alignment, so the paper shows through where the ink is missing, then add one small gilded number. It works on a coffee cup sleeve too: carve the beans with two-colour printing and localised ink dropout, then press a gilded date into a corner.
+
+Copy this line:
+
+> Old paper background, main subject carved as a double-line circular woodcut stamp, printed with two or three faded inks, with colour misregistration and localised ink dropout, a few small gilded details at the edges.
+
+**When to use it:** Photos that still feel balanced inside a circle: a small bird on a branch, a perfume bottle, a person's profile, a bowl of fruit.
+
+**Formerly:** Vintage Circular Travel Stamp<br>**Keywords:** Round souvenir stamp · Rubber-stamp woodcut texture · Faded stamp inks · Touch of gold foil · English headline and keywords
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 180 prompt.
 
-- **What it looks like:** On warm, aged ivory paper sits a small round souvenir stamp: the photo's main subject plus one or two of its most telling surroundings, summed up in the broken lines of a hand-carved rubber stamp and an etching, uneven in weight with worn edges. Old paper fibre, pressed relief, ink bleed, slight misregistration and patchy prints are all visible, and fine ornamental lines, numbers or badge details can carry a touch of gold foil. Two or three colours from the photo become slightly faded stamp inks such as brick red, ochre, turmeric, olive green or deep brown. Wide white space surrounds the stamp, with an English headline and a smaller line of keywords beneath it. The original brief rules out left-right layouts and Chinese captions.
-- **Keywords:** Round souvenir stamp · Rubber-stamp woodcut texture · Faded stamp inks · Touch of gold foil · English headline and keywords
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
